@@ -1,12 +1,12 @@
 # LOTR for Omarchy
 
-Four scenes from *The Lord of the Rings* and *The Silmarillion* take you from Bag End to Valinor. Each 4K wallpaper has a silent, six-second intro that ends on the same view.
+Explore seven scenes from *The Lord of the Rings* and *The Silmarillion*. Each wallpaper has a 6K resolution of 6144 × 3456 pixels and a silent, six-second 4K intro.
 
-![Bag End at night, Rivendell above the falls, the forest of Doriath and the Two Trees of Valinor](screenshots/lotr.webp)
+![Bag End at night, Rivendell above the falls, the forest of Doriath, the Two Trees of Valinor, Edoras in Rohan and Minas Tirith in Gondor](screenshots/lotr.webp)
 
 ## Scenes
 
-[Watch all four intros together](screenshots/intros.webp) or select an individual scene below.
+[Watch the first six intros together](screenshots/intros.webp) or [preview Smoke Rings](screenshots/smoke-rings-intro.webp).
 
 | Wallpaper | Intro | Artwork |
 | --- | --- | --- |
@@ -14,6 +14,14 @@ Four scenes from *The Lord of the Rings* and *The Silmarillion* take you from Ba
 | [Rivendell](backgrounds/2-rivendell.webp) | [Sunlight crosses the halls as mist rises from the waterfalls.](backgrounds/intros/2-rivendell.mp4) | [Jerry VanderStelt](https://wallhaven.cc/w/g86zpe) |
 | [Doriath](backgrounds/3-doriath.webp) | [Fireflies trace the path as light filters through the trees.](backgrounds/intros/3-doriath.mp4) | [Forest on Wallhaven](https://wallhaven.cc/w/l32o52) |
 | [Valinor](backgrounds/4-valinor.webp) | [The light of the Two Trees changes from silver to gold over Tirion.](backgrounds/intros/4-valinor.mp4) | [The Rings of Power](https://wallhaven.cc/w/y8gggx) |
+| [Rohan](backgrounds/5-rohan.webp) | [Dawn lights the Golden Hall as the wind carries white petals across the fields of Edoras.](backgrounds/intros/5-rohan.mp4) | [Christopher Nelson](https://christophernelson.artstation.com/projects/yDKxZ9) |
+| [Gondor](backgrounds/6-gondor.webp) | [Sunlight breaks through the clouds and moves from the tower to the gates of Minas Tirith.](backgrounds/intros/6-gondor.mp4) | [Julian Calle](https://wallhaven.cc/w/rqwk6w) |
+
+## Smoke Rings
+
+In the [Smoke Rings intro](backgrounds/intros/7-smoke-rings.mp4), Gandalf blows three smoke rings over the Shire. Each ring expands and drifts into its place in the [wallpaper](backgrounds/7-smoke-rings.webp). Only the smoke moves.
+
+![Gandalf with his pipe above the lights of the Shire](screenshots/smoke-rings.webp)
 
 ## Use the theme
 
@@ -23,7 +31,7 @@ To install and apply the theme, run:
 omarchy theme install https://github.com/omacom/omarchy-lotr-theme
 ```
 
-To choose a scene, press `Super + Ctrl + Space`. To play the next intro, run:
+To choose a scene, press `Super + Ctrl + Space`. To switch to the next wallpaper, run:
 
 ```sh
 omarchy theme bg next
